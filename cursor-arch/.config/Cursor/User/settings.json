@@ -9,7 +9,6 @@
     "bookmarks.treeLabelMode": "name",
     "diffEditor.renderSideBySide": false,
     "explorer.confirmDragAndDrop": false,
-    "files.autoSave": "afterDelay",
     "explorer.confirmDelete": false,
     "workbench.colorTheme": "Catppuccin Latte",
     "editor.fontFamily": "'JetBrainsMono Nerd Font Mono', Menlo, Monaco, 'Courier New', monospace",
@@ -33,5 +32,7 @@
     ],
     "git.openRepositoryInParentFolders": "never",
     "cursor.composer.queueManualSendBehavior2": "steer",
-    "cursor.composer.queueMessageDefaultBehavior": "steer"
+    "cursor.composer.queueMessageDefaultBehavior": "steer",
+    "files.autoSave": "afterDelay",
+    "gitlens.graph.details.location": "auto"
 }

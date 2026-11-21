@@ -136,6 +136,7 @@ alias lg='lazygit'
 # agents
 alias ca='cursor-agent'
 alias co='codex'
+alias cl='claude'
 
 # rails
 alias bd='bin/dev'
@@ -186,7 +187,7 @@ REMOTE
 }
 alias vps-ping="gping vps 1.1.1.1"
 alias vps-btop="ssh -t vps btop"
-alias vps-logs="cd ~/Code/ioartista_it && kamal app logs -f | $(command -v gstdbuf || command -v stdbuf) -oL tspin"
+alias vps-logs="cd ~/Code/ioartista && kamal app logs -f | $(command -v gstdbuf || command -v stdbuf) -oL tspin"
 alias vps-docker="ssh -t vps lazydocker"
 alias vps-bandwhich="ssh -t vps sudo bandwhich"
 # alias vps-postgres ?
