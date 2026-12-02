@@ -21,6 +21,7 @@ alias ...='cd ../..'
 alias ....='cd ../../..'
 alias dotfiles='cd ~/Code/dotfiles'
 alias ioartista='cd ~/Code/ioartista'
+alias ia='cd ~/Code/ioartista'
 alias lina='cd ~/Code/lina'
 alias lina-messages='cd ~/Code/lina && bin/lina download-messages'
 alias lina-emails='cd ~/Code/lina && bin/lina sync-emails'
@@ -137,6 +138,9 @@ alias lg='lazygit'
 alias ca='cursor-agent'
 alias co='codex'
 alias cl='claude'
+
+# general dev
+alias ct='cloudflared tunnel --url http://localhost:3000'
 
 # rails
 alias bd='bin/dev'
