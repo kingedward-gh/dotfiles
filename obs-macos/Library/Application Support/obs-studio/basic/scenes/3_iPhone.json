@@ -1,5 +1,5 @@
 {
-    "name": "4 iPhone",
+    "name": "3 iPhone",
     "AuxAudioDevice1": {
         "prev_ver": 553648129,
         "name": "Rode",
@@ -902,8 +902,8 @@
             "name": "Vert: Cam All"
         }
     ],
-    "current_scene": "Full: Screen",
-    "current_program_scene": "Full: Screen",
+    "current_scene": "Full: Cam",
+    "current_program_scene": "Full: Cam",
     "canvases": [],
     "current_transition": "Fade",
     "transition_duration": 250,
