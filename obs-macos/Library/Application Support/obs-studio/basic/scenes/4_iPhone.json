@@ -1,6 +1,7 @@
 {
+    "name": "4 iPhone",
     "AuxAudioDevice1": {
-        "prev_ver": 520093696,
+        "prev_ver": 553648129,
         "name": "Rode",
         "uuid": "68a2117e-730d-48cf-a381-4831d4d71fbf",
         "id": "coreaudio_input_capture",
@@ -22,16 +23,19 @@
         "hotkeys": {
             "libobs.mute": [],
             "libobs.unmute": [],
+            "libobs.monitor-on": [],
+            "libobs.monitor-off": [],
             "libobs.push-to-mute": [],
             "libobs.push-to-talk": []
         },
         "deinterlace_mode": 0,
         "deinterlace_field_order": 0,
         "monitoring_type": 0,
+        "monitoring_enabled": false,
         "private_settings": {},
         "filters": [
             {
-                "prev_ver": 520093696,
+                "prev_ver": 553648129,
                 "name": "Noise Suppression",
                 "uuid": "272c199d-ec1d-4639-bd88-ee3d092b0e75",
                 "id": "noise_suppress_filter",
@@ -52,10 +56,11 @@
                 "deinterlace_mode": 0,
                 "deinterlace_field_order": 0,
                 "monitoring_type": 0,
+                "monitoring_enabled": false,
                 "private_settings": {}
             },
             {
-                "prev_ver": 520093696,
+                "prev_ver": 553648129,
                 "name": "Compressor",
                 "uuid": "5e9fffed-fb0c-4e9c-84eb-1db83775fbd5",
                 "id": "compressor_filter",
@@ -76,10 +81,11 @@
                 "deinterlace_mode": 0,
                 "deinterlace_field_order": 0,
                 "monitoring_type": 0,
+                "monitoring_enabled": false,
                 "private_settings": {}
             },
             {
-                "prev_ver": 520093696,
+                "prev_ver": 553648129,
                 "name": "3-Band Equaliser",
                 "uuid": "c46524ac-f6fe-47cc-8386-43e8a600e2d3",
                 "id": "basic_eq_filter",
@@ -103,10 +109,11 @@
                 "deinterlace_mode": 0,
                 "deinterlace_field_order": 0,
                 "monitoring_type": 0,
+                "monitoring_enabled": false,
                 "private_settings": {}
             },
             {
-                "prev_ver": 520093696,
+                "prev_ver": 553648129,
                 "name": "Gain",
                 "uuid": "085c4ddc-2218-439e-b831-d15cc8f9bfac",
                 "id": "gain_filter",
@@ -129,30 +136,14 @@
                 "deinterlace_mode": 0,
                 "deinterlace_field_order": 0,
                 "monitoring_type": 0,
+                "monitoring_enabled": false,
                 "private_settings": {}
             }
         ]
     },
-    "current_scene": "Full: Screen",
-    "current_program_scene": "Full: Screen",
-    "scene_order": [
-        {
-            "name": "Full: Cam"
-        },
-        {
-            "name": "Full: Screen L (1280px) + Cam R"
-        },
-        {
-            "name": "Full: Screen"
-        },
-        {
-            "name": "Vert: Cam All"
-        }
-    ],
-    "name": "4 iPhone",
     "sources": [
         {
-            "prev_ver": 520093696,
+            "prev_ver": 553648129,
             "name": "Screencast",
             "uuid": "4a9509eb-38b0-4eb0-b617-03941eb63b90",
             "id": "screen_capture",
@@ -160,6 +151,7 @@
             "settings": {
                 "undo_uuid": "4a9509eb-38b0-4eb0-b617-03941eb63b90",
                 "application": "com.google.Chrome",
+                "display_uuid": "5B55EF15-6508-4F12-9EB2-3CB6123785BD",
                 "type": 0,
                 "window": 1422,
                 "hide_obs": true
@@ -167,7 +159,7 @@
             "mixers": 193,
             "sync": 0,
             "flags": 0,
-            "volume": 0.70854663848876953,
+            "volume": 0.7085466384887695,
             "balance": 0.5,
             "enabled": true,
             "muted": true,
@@ -178,24 +170,27 @@
             "hotkeys": {
                 "libobs.mute": [],
                 "libobs.unmute": [],
+                "libobs.monitor-on": [],
+                "libobs.monitor-off": [],
                 "libobs.push-to-mute": [],
                 "libobs.push-to-talk": []
             },
             "deinterlace_mode": 0,
             "deinterlace_field_order": 0,
             "monitoring_type": 0,
+            "monitoring_enabled": false,
             "private_settings": {}
         },
         {
-            "prev_ver": 520093696,
+            "prev_ver": 553648129,
             "name": "iPhone",
             "uuid": "7d6e359a-a1a1-4a30-aaf3-df128ca417c8",
             "id": "av_capture_input",
             "versioned_id": "av_capture_input_v2",
             "settings": {
                 "device": "F0BE8750-B8BD-43CD-99E2-4F0100000001",
-                "preset": "AVCaptureSessionPresetHigh",
-                "device_name": "King Edward Camera"
+                "device_name": "King Edward Camera",
+                "preset": "AVCaptureSessionPresetHigh"
             },
             "mixers": 255,
             "sync": 0,
@@ -211,16 +206,19 @@
             "hotkeys": {
                 "libobs.mute": [],
                 "libobs.unmute": [],
+                "libobs.monitor-on": [],
+                "libobs.monitor-off": [],
                 "libobs.push-to-mute": [],
                 "libobs.push-to-talk": []
             },
             "deinterlace_mode": 0,
             "deinterlace_field_order": 0,
             "monitoring_type": 0,
+            "monitoring_enabled": false,
             "private_settings": {}
         },
         {
-            "prev_ver": 520093696,
+            "prev_ver": 553648129,
             "name": "Full: Screen L (1280px) + Cam R",
             "uuid": "449ae6bc-0ddd-4827-b8b0-cbbf30334a21",
             "id": "scene",
@@ -254,7 +252,7 @@
                             "y": 0.0
                         },
                         "pos_rel": {
-                            "x": -0.53518515825271606,
+                            "x": -0.5351851582527161,
                             "y": -1.0
                         },
                         "scale": {
@@ -426,12 +424,14 @@
             "deinterlace_mode": 0,
             "deinterlace_field_order": 0,
             "monitoring_type": 0,
+            "monitoring_enabled": false,
+            "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e",
             "private_settings": {
                 "show_in_multiview": true
             }
         },
         {
-            "prev_ver": 520093696,
+            "prev_ver": 553648129,
             "name": "Vert: Cam All",
             "uuid": "2c0244f8-9e26-47eb-9025-84507a0d9dd6",
             "id": "scene",
@@ -469,11 +469,11 @@
                             "y": -1.0
                         },
                         "scale": {
-                            "x": 0.99990236759185791,
+                            "x": 0.9999023675918579,
                             "y": 1.0
                         },
                         "scale_rel": {
-                            "x": 0.99990236759185791,
+                            "x": 0.9999023675918579,
                             "y": 1.0
                         },
                         "bounds": {
@@ -574,10 +574,12 @@
             "deinterlace_mode": 0,
             "deinterlace_field_order": 0,
             "monitoring_type": 0,
+            "monitoring_enabled": false,
+            "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e",
             "private_settings": {}
         },
         {
-            "prev_ver": 520093696,
+            "prev_ver": 553648129,
             "name": "Full: Cam",
             "uuid": "f402c8b1-8829-4f38-8523-523981339a2e",
             "id": "scene",
@@ -726,10 +728,12 @@
             "deinterlace_mode": 0,
             "deinterlace_field_order": 0,
             "monitoring_type": 0,
+            "monitoring_enabled": false,
+            "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e",
             "private_settings": {}
         },
         {
-            "prev_ver": 520093696,
+            "prev_ver": 553648129,
             "name": "Full: Screen",
             "uuid": "608d4e78-20ae-4dff-b9c0-aab409eb2da1",
             "id": "scene",
@@ -878,10 +882,32 @@
             "deinterlace_mode": 0,
             "deinterlace_field_order": 0,
             "monitoring_type": 0,
+            "monitoring_enabled": false,
+            "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e",
             "private_settings": {}
         }
     ],
     "groups": [],
+    "scene_order": [
+        {
+            "name": "Full: Cam"
+        },
+        {
+            "name": "Full: Screen L (1280px) + Cam R"
+        },
+        {
+            "name": "Full: Screen"
+        },
+        {
+            "name": "Vert: Cam All"
+        }
+    ],
+    "current_scene": "Full: Screen",
+    "current_program_scene": "Full: Screen",
+    "canvases": [],
+    "current_transition": "Fade",
+    "transition_duration": 250,
+    "transitions": [],
     "quick_transitions": [
         {
             "name": "Cut",
@@ -905,13 +931,10 @@
             "fade_to_black": true
         }
     ],
-    "transitions": [],
     "saved_projectors": [],
-    "current_transition": "Fade",
-    "transition_duration": 250,
     "preview_locked": false,
     "scaling_enabled": false,
-    "scaling_level": 0,
+    "scaling_level": -11,
     "scaling_off_x": 0.0,
     "scaling_off_y": 0.0,
     "virtual-camera": {
@@ -947,9 +970,9 @@
         "x": 1920,
         "y": 1080
     },
-    "version": 2,
     "migration_resolution": {
         "x": 1920,
         "y": 1080
-    }
+    },
+    "version": 2
 }

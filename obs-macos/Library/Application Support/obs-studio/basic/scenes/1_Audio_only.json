@@ -1,6 +1,7 @@
 {
+    "name": "1 Audio only",
     "AuxAudioDevice1": {
-        "prev_ver": 520093696,
+        "prev_ver": 553648129,
         "name": "Rode",
         "uuid": "6d90f86b-e999-478f-8ddb-02d9216cd3d6",
         "id": "coreaudio_input_capture",
@@ -22,16 +23,19 @@
         "hotkeys": {
             "libobs.mute": [],
             "libobs.unmute": [],
+            "libobs.monitor-on": [],
+            "libobs.monitor-off": [],
             "libobs.push-to-mute": [],
             "libobs.push-to-talk": []
         },
         "deinterlace_mode": 0,
         "deinterlace_field_order": 0,
         "monitoring_type": 0,
+        "monitoring_enabled": false,
         "private_settings": {},
         "filters": [
             {
-                "prev_ver": 520093696,
+                "prev_ver": 553648129,
                 "name": "Noise Suppression",
                 "uuid": "e76b7edd-446f-41e7-a98a-bbb3a499fb01",
                 "id": "noise_suppress_filter",
@@ -52,10 +56,11 @@
                 "deinterlace_mode": 0,
                 "deinterlace_field_order": 0,
                 "monitoring_type": 0,
+                "monitoring_enabled": false,
                 "private_settings": {}
             },
             {
-                "prev_ver": 520093696,
+                "prev_ver": 553648129,
                 "name": "Compressor",
                 "uuid": "893796a0-8f7e-4f3c-9633-a9320dcd78c7",
                 "id": "compressor_filter",
@@ -76,10 +81,11 @@
                 "deinterlace_mode": 0,
                 "deinterlace_field_order": 0,
                 "monitoring_type": 0,
+                "monitoring_enabled": false,
                 "private_settings": {}
             },
             {
-                "prev_ver": 520093696,
+                "prev_ver": 553648129,
                 "name": "3-Band Equaliser",
                 "uuid": "906a22ee-9e8a-4ea3-865e-fd1dc2ec69a4",
                 "id": "basic_eq_filter",
@@ -103,10 +109,11 @@
                 "deinterlace_mode": 0,
                 "deinterlace_field_order": 0,
                 "monitoring_type": 0,
+                "monitoring_enabled": false,
                 "private_settings": {}
             },
             {
-                "prev_ver": 520093696,
+                "prev_ver": 553648129,
                 "name": "Gain",
                 "uuid": "6cce77a5-58f9-4b85-b38c-c0aa2466add5",
                 "id": "gain_filter",
@@ -129,27 +136,83 @@
                 "deinterlace_mode": 0,
                 "deinterlace_field_order": 0,
                 "monitoring_type": 0,
+                "monitoring_enabled": false,
                 "private_settings": {}
             }
         ]
     },
-    "current_scene": "Rode + King Edward",
-    "current_program_scene": "Rode + King Edward",
-    "scene_order": [
-        {
-            "name": "Rode + King Edward"
-        },
-        {
-            "name": "Rode + The Harmony Model"
-        },
-        {
-            "name": "Rode + Blank"
-        }
-    ],
-    "name": "1 Audio only",
     "sources": [
         {
-            "prev_ver": 520093696,
+            "prev_ver": 553648129,
+            "name": "Text ked",
+            "uuid": "feff0736-4086-470a-be63-cac0d8b89704",
+            "id": "text_ft2_source",
+            "versioned_id": "text_ft2_source_v2",
+            "settings": {
+                "from_file": false,
+                "text": "King Edward",
+                "font": {
+                    "face": "Harmonia Sans Pro Cyr",
+                    "style": "Bold",
+                    "size": 200,
+                    "flags": 1
+                },
+                "antialiasing": true
+            },
+            "mixers": 0,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false,
+            "push-to-mute": false,
+            "push-to-mute-delay": 0,
+            "push-to-talk": false,
+            "push-to-talk-delay": 0,
+            "hotkeys": {},
+            "deinterlace_mode": 0,
+            "deinterlace_field_order": 0,
+            "monitoring_type": 0,
+            "monitoring_enabled": false,
+            "private_settings": {}
+        },
+        {
+            "prev_ver": 553648129,
+            "name": "BrioMic",
+            "uuid": "6e922290-acad-4f8c-ac4b-e7fc2dc650ff",
+            "id": "coreaudio_input_capture",
+            "versioned_id": "coreaudio_input_capture",
+            "settings": {
+                "device_id": "AppleUSBAudioEngine:Unknown Manufacturer:Brio 300:2240CFA5A588:3"
+            },
+            "mixers": 255,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false,
+            "push-to-mute": false,
+            "push-to-mute-delay": 0,
+            "push-to-talk": false,
+            "push-to-talk-delay": 0,
+            "hotkeys": {
+                "libobs.mute": [],
+                "libobs.unmute": [],
+                "libobs.monitor-on": [],
+                "libobs.monitor-off": [],
+                "libobs.push-to-mute": [],
+                "libobs.push-to-talk": []
+            },
+            "deinterlace_mode": 0,
+            "deinterlace_field_order": 0,
+            "monitoring_type": 0,
+            "monitoring_enabled": false,
+            "private_settings": {}
+        },
+        {
+            "prev_ver": 553648129,
             "name": "Rode + Blank",
             "uuid": "917d01be-151a-4fee-b0f3-57a86dc78a3d",
             "id": "scene",
@@ -235,10 +298,12 @@
             "deinterlace_mode": 0,
             "deinterlace_field_order": 0,
             "monitoring_type": 0,
+            "monitoring_enabled": false,
+            "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e",
             "private_settings": {}
         },
         {
-            "prev_ver": 520093696,
+            "prev_ver": 553648129,
             "name": "Rode + King Edward",
             "uuid": "c64634f4-5320-4eed-9448-69c7114ab096",
             "id": "scene",
@@ -276,12 +341,12 @@
                             "y": -0.14166665077209473
                         },
                         "scale": {
-                            "x": 0.61884468793869019,
-                            "y": 0.61888110637664795
+                            "x": 0.6188446879386902,
+                            "y": 0.618881106376648
                         },
                         "scale_rel": {
-                            "x": 0.61884468793869019,
-                            "y": 0.61888110637664795
+                            "x": 0.6188446879386902,
+                            "y": 0.618881106376648
                         },
                         "bounds": {
                             "x": 0.0,
@@ -381,21 +446,23 @@
             "deinterlace_mode": 0,
             "deinterlace_field_order": 0,
             "monitoring_type": 0,
+            "monitoring_enabled": false,
+            "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e",
             "private_settings": {}
         },
         {
-            "prev_ver": 520093696,
-            "name": "Rode + The Harmony Model",
-            "uuid": "5d3102c9-7dec-40dc-8f32-d4f08074ff62",
+            "prev_ver": 553648129,
+            "name": "BrioMic + King Edward",
+            "uuid": "dadc2eeb-c559-491f-a8c9-e3c7b335366e",
             "id": "scene",
             "versioned_id": "scene",
             "settings": {
-                "id_counter": 2,
+                "id_counter": 3,
                 "custom_size": false,
                 "items": [
                     {
-                        "name": "Text thm",
-                        "source_uuid": "84732509-a0fe-42c8-a067-6273fc9e6c1a",
+                        "name": "Text ked",
+                        "source_uuid": "feff0736-4086-470a-be63-cac0d8b89704",
                         "visible": true,
                         "locked": false,
                         "rot": 0.0,
@@ -411,23 +478,23 @@
                         "crop_top": 0,
                         "crop_right": 0,
                         "crop_bottom": 0,
-                        "id": 1,
+                        "id": 2,
                         "group_item_backup": false,
                         "pos": {
-                            "x": 395.5,
+                            "x": 599.0,
                             "y": 463.5
                         },
                         "pos_rel": {
-                            "x": -1.0457329750061035,
-                            "y": -0.14154040813446045
+                            "x": -0.6685185432434082,
+                            "y": -0.14166665077209473
                         },
                         "scale": {
-                            "x": 0.61884468793869019,
-                            "y": 0.61888110637664795
+                            "x": 0.6188446879386902,
+                            "y": 0.618881106376648
                         },
                         "scale_rel": {
-                            "x": 0.61884468793869019,
-                            "y": 0.61888110637664795
+                            "x": 0.6188446879386902,
+                            "y": 0.618881106376648
                         },
                         "bounds": {
                             "x": 0.0,
@@ -449,8 +516,100 @@
                         "private_settings": {}
                     },
                     {
-                        "name": "Rode",
-                        "source_uuid": "6d90f86b-e999-478f-8ddb-02d9216cd3d6",
+                        "name": "BrioMic",
+                        "source_uuid": "6e922290-acad-4f8c-ac4b-e7fc2dc650ff",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "scale_ref": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "align": 5,
+                        "bounds_type": 0,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 3,
+                        "group_item_backup": false,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "pos_rel": {
+                            "x": -1.7777777910232544,
+                            "y": -1.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "scale_rel": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "bounds": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "bounds_rel": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "show_transition": {
+                            "duration": 300
+                        },
+                        "hide_transition": {
+                            "duration": 300
+                        },
+                        "private_settings": {}
+                    }
+                ]
+            },
+            "mixers": 0,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false,
+            "push-to-mute": false,
+            "push-to-mute-delay": 0,
+            "push-to-talk": false,
+            "push-to-talk-delay": 0,
+            "hotkeys": {
+                "OBSBasic.SelectScene": [],
+                "libobs.show_scene_item.2": [],
+                "libobs.hide_scene_item.2": [],
+                "libobs.show_scene_item.3": [],
+                "libobs.hide_scene_item.3": []
+            },
+            "deinterlace_mode": 0,
+            "deinterlace_field_order": 0,
+            "monitoring_type": 0,
+            "monitoring_enabled": false,
+            "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e",
+            "private_settings": {}
+        },
+        {
+            "prev_ver": 553648129,
+            "name": "BrioMic + Blank",
+            "uuid": "d58ebe8f-317e-4413-9e9b-f4c9ee97cebe",
+            "id": "scene",
+            "versioned_id": "scene",
+            "settings": {
+                "id_counter": 2,
+                "custom_size": false,
+                "items": [
+                    {
+                        "name": "BrioMic",
+                        "source_uuid": "6e922290-acad-4f8c-ac4b-e7fc2dc650ff",
                         "visible": true,
                         "locked": false,
                         "rot": 0.0,
@@ -496,15 +655,14 @@
                         "blend_method": "default",
                         "blend_type": "normal",
                         "show_transition": {
-                            "duration": 0
+                            "duration": 300
                         },
                         "hide_transition": {
-                            "duration": 0
+                            "duration": 300
                         },
                         "private_settings": {}
                     }
-                ],
-                "notes": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n<html><head><meta name=\"qrichtext\" content=\"1\" /><meta charset=\"utf-8\" /><style type=\"text/css\">\np, li { white-space: pre-wrap; }\nhr { height: 1px; border-width: 0; }\nli.unchecked::marker { content: \"\\2610\"; }\nli.checked::marker { content: \"\\2612\"; }\n</style></head><body style=\" font-family:'Open Sans','.AppleSystemUIFont','Helvetica','Arial','MS Shell Dlg','sans-serif'; font-size:12pt; font-weight:400; font-style:normal;\">\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><br /></p></body></html>"
+                ]
             },
             "mixers": 0,
             "sync": 0,
@@ -519,86 +677,38 @@
             "push-to-talk-delay": 0,
             "hotkeys": {
                 "OBSBasic.SelectScene": [],
-                "libobs.show_scene_item.1": [],
-                "libobs.hide_scene_item.1": [],
                 "libobs.show_scene_item.2": [],
                 "libobs.hide_scene_item.2": []
             },
             "deinterlace_mode": 0,
             "deinterlace_field_order": 0,
             "monitoring_type": 0,
-            "private_settings": {}
-        },
-        {
-            "prev_ver": 520093696,
-            "name": "Text ked",
-            "uuid": "feff0736-4086-470a-be63-cac0d8b89704",
-            "id": "text_ft2_source",
-            "versioned_id": "text_ft2_source_v2",
-            "settings": {
-                "from_file": false,
-                "text": "King Edward",
-                "font": {
-                    "face": "Harmonia Sans Pro Cyr",
-                    "style": "Bold",
-                    "size": 200,
-                    "flags": 1
-                },
-                "antialiasing": true
-            },
-            "mixers": 0,
-            "sync": 0,
-            "flags": 0,
-            "volume": 1.0,
-            "balance": 0.5,
-            "enabled": true,
-            "muted": false,
-            "push-to-mute": false,
-            "push-to-mute-delay": 0,
-            "push-to-talk": false,
-            "push-to-talk-delay": 0,
-            "hotkeys": {},
-            "deinterlace_mode": 0,
-            "deinterlace_field_order": 0,
-            "monitoring_type": 0,
-            "private_settings": {}
-        },
-        {
-            "prev_ver": 520093696,
-            "name": "Text thm",
-            "uuid": "84732509-a0fe-42c8-a067-6273fc9e6c1a",
-            "id": "text_ft2_source",
-            "versioned_id": "text_ft2_source_v2",
-            "settings": {
-                "from_file": false,
-                "text": "The Harmony Model",
-                "font": {
-                    "face": "Harmonia Sans Pro Cyr",
-                    "style": "Bold",
-                    "size": 200,
-                    "flags": 1
-                },
-                "antialiasing": true
-            },
-            "mixers": 0,
-            "sync": 0,
-            "flags": 0,
-            "volume": 1.0,
-            "balance": 0.5,
-            "enabled": true,
-            "muted": false,
-            "push-to-mute": false,
-            "push-to-mute-delay": 0,
-            "push-to-talk": false,
-            "push-to-talk-delay": 0,
-            "hotkeys": {},
-            "deinterlace_mode": 0,
-            "deinterlace_field_order": 0,
-            "monitoring_type": 0,
+            "monitoring_enabled": false,
+            "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e",
             "private_settings": {}
         }
     ],
     "groups": [],
+    "scene_order": [
+        {
+            "name": "Rode + King Edward"
+        },
+        {
+            "name": "Rode + Blank"
+        },
+        {
+            "name": "BrioMic + King Edward"
+        },
+        {
+            "name": "BrioMic + Blank"
+        }
+    ],
+    "current_scene": "BrioMic + King Edward",
+    "current_program_scene": "BrioMic + King Edward",
+    "canvases": [],
+    "current_transition": "Fade",
+    "transition_duration": 300,
+    "transitions": [],
     "quick_transitions": [
         {
             "name": "Cut",
@@ -622,13 +732,10 @@
             "fade_to_black": true
         }
     ],
-    "transitions": [],
     "saved_projectors": [],
-    "current_transition": "Fade",
-    "transition_duration": 300,
     "preview_locked": false,
     "scaling_enabled": false,
-    "scaling_level": 0,
+    "scaling_level": -11,
     "scaling_off_x": 0.0,
     "scaling_off_y": 0.0,
     "virtual-camera": {
@@ -664,9 +771,9 @@
         "x": 1920,
         "y": 1080
     },
-    "version": 2,
     "migration_resolution": {
         "x": 1920,
         "y": 1080
-    }
+    },
+    "version": 2
 }

@@ -1,6 +1,7 @@
 {
+    "name": "3 Brio",
     "AuxAudioDevice1": {
-        "prev_ver": 520093696,
+        "prev_ver": 553648129,
         "name": "Rode",
         "uuid": "4ce0f3de-d600-4583-b05d-5ee1f07863e5",
         "id": "coreaudio_input_capture",
@@ -22,16 +23,19 @@
         "hotkeys": {
             "libobs.mute": [],
             "libobs.unmute": [],
+            "libobs.monitor-on": [],
+            "libobs.monitor-off": [],
             "libobs.push-to-mute": [],
             "libobs.push-to-talk": []
         },
         "deinterlace_mode": 0,
         "deinterlace_field_order": 0,
         "monitoring_type": 0,
+        "monitoring_enabled": false,
         "private_settings": {},
         "filters": [
             {
-                "prev_ver": 520093696,
+                "prev_ver": 553648129,
                 "name": "Noise Suppression",
                 "uuid": "c143ddfa-7dbc-4d76-87df-7254cdd41d3c",
                 "id": "noise_suppress_filter",
@@ -52,10 +56,11 @@
                 "deinterlace_mode": 0,
                 "deinterlace_field_order": 0,
                 "monitoring_type": 0,
+                "monitoring_enabled": false,
                 "private_settings": {}
             },
             {
-                "prev_ver": 520093696,
+                "prev_ver": 553648129,
                 "name": "Compressor",
                 "uuid": "c0aaeaff-94a9-480e-a3b4-7a2525f27097",
                 "id": "compressor_filter",
@@ -76,10 +81,11 @@
                 "deinterlace_mode": 0,
                 "deinterlace_field_order": 0,
                 "monitoring_type": 0,
+                "monitoring_enabled": false,
                 "private_settings": {}
             },
             {
-                "prev_ver": 520093696,
+                "prev_ver": 553648129,
                 "name": "3-Band Equaliser",
                 "uuid": "7714c196-4749-4713-91a1-f4ccab5c823f",
                 "id": "basic_eq_filter",
@@ -103,10 +109,11 @@
                 "deinterlace_mode": 0,
                 "deinterlace_field_order": 0,
                 "monitoring_type": 0,
+                "monitoring_enabled": false,
                 "private_settings": {}
             },
             {
-                "prev_ver": 520093696,
+                "prev_ver": 553648129,
                 "name": "Gain",
                 "uuid": "2bfd0059-dcc1-45db-bd92-a23766ae7417",
                 "id": "gain_filter",
@@ -129,36 +136,21 @@
                 "deinterlace_mode": 0,
                 "deinterlace_field_order": 0,
                 "monitoring_type": 0,
+                "monitoring_enabled": false,
                 "private_settings": {}
             }
         ]
     },
-    "current_scene": "Rode + Screen + Brio",
-    "current_program_scene": "Rode + Screen + Brio",
-    "scene_order": [
-        {
-            "name": "Rode + Screen + Brio"
-        },
-        {
-            "name": "Rode + Screen"
-        },
-        {
-            "name": "AirPods + Screen + Brio"
-        },
-        {
-            "name": "AirPods + Screen"
-        }
-    ],
-    "name": "3 Brio",
     "sources": [
         {
-            "prev_ver": 520093696,
+            "prev_ver": 553648129,
             "name": "Screencast",
             "uuid": "dae71a22-edf8-4a4b-ba91-6764609c6fac",
             "id": "screen_capture",
             "versioned_id": "screen_capture",
             "settings": {
                 "application": "com.google.Chrome",
+                "display_uuid": "5B55EF15-6508-4F12-9EB2-3CB6123785BD",
                 "type": 0,
                 "window": 1422,
                 "hide_obs": true
@@ -166,7 +158,7 @@
             "mixers": 193,
             "sync": 0,
             "flags": 0,
-            "volume": 0.71159136295318604,
+            "volume": 0.711591362953186,
             "balance": 0.5,
             "enabled": true,
             "muted": false,
@@ -177,16 +169,19 @@
             "hotkeys": {
                 "libobs.mute": [],
                 "libobs.unmute": [],
+                "libobs.monitor-on": [],
+                "libobs.monitor-off": [],
                 "libobs.push-to-mute": [],
                 "libobs.push-to-talk": []
             },
             "deinterlace_mode": 0,
             "deinterlace_field_order": 0,
             "monitoring_type": 0,
+            "monitoring_enabled": false,
             "private_settings": {}
         },
         {
-            "prev_ver": 520093696,
+            "prev_ver": 553648129,
             "name": "Brio",
             "uuid": "240ffd41-ddf7-43cb-b09c-cf71d8b4413a",
             "id": "macos-avcapture",
@@ -209,16 +204,135 @@
             "hotkeys": {
                 "libobs.mute": [],
                 "libobs.unmute": [],
+                "libobs.monitor-on": [],
+                "libobs.monitor-off": [],
                 "libobs.push-to-mute": [],
                 "libobs.push-to-talk": []
             },
             "deinterlace_mode": 0,
             "deinterlace_field_order": 0,
             "monitoring_type": 0,
+            "monitoring_enabled": false,
             "private_settings": {}
         },
         {
-            "prev_ver": 520093696,
+            "prev_ver": 553648129,
+            "name": "AirPods",
+            "uuid": "86b649f8-3a5b-4145-b4c8-17d26659f900",
+            "id": "coreaudio_input_capture",
+            "versioned_id": "coreaudio_input_capture",
+            "settings": {
+                "device_id": "6C-B1-33-5F-A3-A7:input"
+            },
+            "mixers": 255,
+            "sync": 0,
+            "flags": 0,
+            "volume": 0.5629795789718628,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false,
+            "push-to-mute": false,
+            "push-to-mute-delay": 0,
+            "push-to-talk": false,
+            "push-to-talk-delay": 0,
+            "hotkeys": {
+                "libobs.mute": [],
+                "libobs.unmute": [],
+                "libobs.monitor-on": [],
+                "libobs.monitor-off": [],
+                "libobs.push-to-mute": [],
+                "libobs.push-to-talk": []
+            },
+            "deinterlace_mode": 0,
+            "deinterlace_field_order": 0,
+            "monitoring_type": 0,
+            "monitoring_enabled": false,
+            "private_settings": {
+                "mixer_pinned": false
+            },
+            "filters": [
+                {
+                    "prev_ver": 553648129,
+                    "name": "Noise Suppression",
+                    "uuid": "90c4204c-0e63-4b38-ba83-679aabfc530e",
+                    "id": "noise_suppress_filter",
+                    "versioned_id": "noise_suppress_filter_v2",
+                    "settings": {},
+                    "mixers": 255,
+                    "sync": 0,
+                    "flags": 0,
+                    "volume": 1.0,
+                    "balance": 0.5,
+                    "enabled": true,
+                    "muted": false,
+                    "push-to-mute": false,
+                    "push-to-mute-delay": 0,
+                    "push-to-talk": false,
+                    "push-to-talk-delay": 0,
+                    "hotkeys": {},
+                    "deinterlace_mode": 0,
+                    "deinterlace_field_order": 0,
+                    "monitoring_type": 0,
+                    "monitoring_enabled": false,
+                    "private_settings": {}
+                },
+                {
+                    "prev_ver": 553648129,
+                    "name": "Compressor",
+                    "uuid": "79032c82-479f-4cc9-89d3-27bbc22635b5",
+                    "id": "compressor_filter",
+                    "versioned_id": "compressor_filter",
+                    "settings": {},
+                    "mixers": 255,
+                    "sync": 0,
+                    "flags": 0,
+                    "volume": 1.0,
+                    "balance": 0.5,
+                    "enabled": true,
+                    "muted": false,
+                    "push-to-mute": false,
+                    "push-to-mute-delay": 0,
+                    "push-to-talk": false,
+                    "push-to-talk-delay": 0,
+                    "hotkeys": {},
+                    "deinterlace_mode": 0,
+                    "deinterlace_field_order": 0,
+                    "monitoring_type": 0,
+                    "monitoring_enabled": false,
+                    "private_settings": {}
+                },
+                {
+                    "prev_ver": 553648129,
+                    "name": "3-Band Equaliser",
+                    "uuid": "af0c9c72-432f-43ff-bccf-8fe82acdab5d",
+                    "id": "basic_eq_filter",
+                    "versioned_id": "basic_eq_filter",
+                    "settings": {
+                        "low": 3.0,
+                        "high": 2.0
+                    },
+                    "mixers": 255,
+                    "sync": 0,
+                    "flags": 0,
+                    "volume": 1.0,
+                    "balance": 0.5,
+                    "enabled": true,
+                    "muted": false,
+                    "push-to-mute": false,
+                    "push-to-mute-delay": 0,
+                    "push-to-talk": false,
+                    "push-to-talk-delay": 0,
+                    "hotkeys": {},
+                    "deinterlace_mode": 0,
+                    "deinterlace_field_order": 0,
+                    "monitoring_type": 0,
+                    "monitoring_enabled": false,
+                    "private_settings": {}
+                }
+            ]
+        },
+        {
+            "prev_ver": 553648129,
             "name": "Rode + Screen + Brio",
             "uuid": "540242e2-0222-448d-ba21-82b972d5604b",
             "id": "scene",
@@ -256,8 +370,8 @@
                             "y": -1.0
                         },
                         "scale": {
-                            "x": 0.66666668653488159,
-                            "y": 0.66666668653488159
+                            "x": 1.0,
+                            "y": 1.0
                         },
                         "scale_rel": {
                             "x": 1.0,
@@ -303,7 +417,7 @@
                         "id": 5,
                         "group_item_backup": false,
                         "pos": {
-                            "x": 1280.0,
+                            "x": 1920.0,
                             "y": 0.0
                         },
                         "pos_rel": {
@@ -311,19 +425,19 @@
                             "y": -1.0
                         },
                         "scale": {
-                            "x": 0.22222223877906799,
-                            "y": 0.22222223877906799
+                            "x": 0.3333333432674408,
+                            "y": 0.3333333432674408
                         },
                         "scale_rel": {
                             "x": 0.3333333432674408,
                             "y": 0.3333333432674408
                         },
                         "bounds": {
-                            "x": 1280.0,
-                            "y": 720.0
+                            "x": 1920.0,
+                            "y": 1080.0
                         },
                         "bounds_rel": {
-                            "x": 3.5555555820465088,
+                            "x": 3.555555582046509,
                             "y": 2.0
                         },
                         "scale_filter": "disable",
@@ -366,8 +480,8 @@
                             "y": -1.0
                         },
                         "scale": {
-                            "x": 0.66666668653488159,
-                            "y": 0.66666668653488159
+                            "x": 1.0,
+                            "y": 1.0
                         },
                         "scale_rel": {
                             "x": 1.0,
@@ -417,12 +531,14 @@
             "deinterlace_mode": 0,
             "deinterlace_field_order": 0,
             "monitoring_type": 0,
+            "monitoring_enabled": false,
+            "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e",
             "private_settings": {
                 "show_in_multiview": true
             }
         },
         {
-            "prev_ver": 520093696,
+            "prev_ver": 553648129,
             "name": "Rode + Screen",
             "uuid": "4db0e4de-9d31-4ff9-8948-81b47c180398",
             "id": "scene",
@@ -460,8 +576,8 @@
                             "y": -1.0
                         },
                         "scale": {
-                            "x": 0.66666668653488159,
-                            "y": 0.66666668653488159
+                            "x": 1.0,
+                            "y": 1.0
                         },
                         "scale_rel": {
                             "x": 1.0,
@@ -515,8 +631,8 @@
                             "y": -1.0
                         },
                         "scale": {
-                            "x": 0.66666668653488159,
-                            "y": 0.66666668653488159
+                            "x": 1.0,
+                            "y": 1.0
                         },
                         "scale_rel": {
                             "x": 1.0,
@@ -564,10 +680,12 @@
             "deinterlace_mode": 0,
             "deinterlace_field_order": 0,
             "monitoring_type": 0,
+            "monitoring_enabled": false,
+            "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e",
             "private_settings": {}
         },
         {
-            "prev_ver": 520093696,
+            "prev_ver": 553648129,
             "name": "AirPods + Screen",
             "uuid": "d4f6ee6d-8f43-4bac-b0b4-4a723c63b010",
             "id": "scene",
@@ -605,8 +723,8 @@
                             "y": -1.0
                         },
                         "scale": {
-                            "x": 0.66666668653488159,
-                            "y": 0.66666668653488159
+                            "x": 1.0,
+                            "y": 1.0
                         },
                         "scale_rel": {
                             "x": 1.0,
@@ -660,8 +778,8 @@
                             "y": -1.0
                         },
                         "scale": {
-                            "x": 0.66666668653488159,
-                            "y": 0.66666668653488159
+                            "x": 1.0,
+                            "y": 1.0
                         },
                         "scale_rel": {
                             "x": 1.0,
@@ -709,118 +827,12 @@
             "deinterlace_mode": 0,
             "deinterlace_field_order": 0,
             "monitoring_type": 0,
+            "monitoring_enabled": false,
+            "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e",
             "private_settings": {}
         },
         {
-            "prev_ver": 520093696,
-            "name": "AirPods",
-            "uuid": "86b649f8-3a5b-4145-b4c8-17d26659f900",
-            "id": "coreaudio_input_capture",
-            "versioned_id": "coreaudio_input_capture",
-            "settings": {
-                "device_id": "6C-B1-33-5F-A3-A7:input"
-            },
-            "mixers": 255,
-            "sync": 0,
-            "flags": 0,
-            "volume": 0.56297957897186279,
-            "balance": 0.5,
-            "enabled": true,
-            "muted": false,
-            "push-to-mute": false,
-            "push-to-mute-delay": 0,
-            "push-to-talk": false,
-            "push-to-talk-delay": 0,
-            "hotkeys": {
-                "libobs.mute": [],
-                "libobs.unmute": [],
-                "libobs.push-to-mute": [],
-                "libobs.push-to-talk": []
-            },
-            "deinterlace_mode": 0,
-            "deinterlace_field_order": 0,
-            "monitoring_type": 0,
-            "private_settings": {},
-            "filters": [
-                {
-                    "prev_ver": 520093696,
-                    "name": "Noise Suppression",
-                    "uuid": "90c4204c-0e63-4b38-ba83-679aabfc530e",
-                    "id": "noise_suppress_filter",
-                    "versioned_id": "noise_suppress_filter_v2",
-                    "settings": {},
-                    "mixers": 255,
-                    "sync": 0,
-                    "flags": 0,
-                    "volume": 1.0,
-                    "balance": 0.5,
-                    "enabled": true,
-                    "muted": false,
-                    "push-to-mute": false,
-                    "push-to-mute-delay": 0,
-                    "push-to-talk": false,
-                    "push-to-talk-delay": 0,
-                    "hotkeys": {},
-                    "deinterlace_mode": 0,
-                    "deinterlace_field_order": 0,
-                    "monitoring_type": 0,
-                    "private_settings": {}
-                },
-                {
-                    "prev_ver": 520093696,
-                    "name": "Compressor",
-                    "uuid": "79032c82-479f-4cc9-89d3-27bbc22635b5",
-                    "id": "compressor_filter",
-                    "versioned_id": "compressor_filter",
-                    "settings": {},
-                    "mixers": 255,
-                    "sync": 0,
-                    "flags": 0,
-                    "volume": 1.0,
-                    "balance": 0.5,
-                    "enabled": true,
-                    "muted": false,
-                    "push-to-mute": false,
-                    "push-to-mute-delay": 0,
-                    "push-to-talk": false,
-                    "push-to-talk-delay": 0,
-                    "hotkeys": {},
-                    "deinterlace_mode": 0,
-                    "deinterlace_field_order": 0,
-                    "monitoring_type": 0,
-                    "private_settings": {}
-                },
-                {
-                    "prev_ver": 520093696,
-                    "name": "3-Band Equaliser",
-                    "uuid": "af0c9c72-432f-43ff-bccf-8fe82acdab5d",
-                    "id": "basic_eq_filter",
-                    "versioned_id": "basic_eq_filter",
-                    "settings": {
-                        "low": 3.0,
-                        "high": 2.0
-                    },
-                    "mixers": 255,
-                    "sync": 0,
-                    "flags": 0,
-                    "volume": 1.0,
-                    "balance": 0.5,
-                    "enabled": true,
-                    "muted": false,
-                    "push-to-mute": false,
-                    "push-to-mute-delay": 0,
-                    "push-to-talk": false,
-                    "push-to-talk-delay": 0,
-                    "hotkeys": {},
-                    "deinterlace_mode": 0,
-                    "deinterlace_field_order": 0,
-                    "monitoring_type": 0,
-                    "private_settings": {}
-                }
-            ]
-        },
-        {
-            "prev_ver": 520093696,
+            "prev_ver": 553648129,
             "name": "AirPods + Screen + Brio",
             "uuid": "8c5fb3a3-af90-46a3-a642-8cb76b730fdd",
             "id": "scene",
@@ -858,8 +870,8 @@
                             "y": -1.0
                         },
                         "scale": {
-                            "x": 0.66666668653488159,
-                            "y": 0.66666668653488159
+                            "x": 1.0,
+                            "y": 1.0
                         },
                         "scale_rel": {
                             "x": 1.0,
@@ -905,7 +917,7 @@
                         "id": 3,
                         "group_item_backup": false,
                         "pos": {
-                            "x": 1280.0,
+                            "x": 1920.0,
                             "y": 0.0
                         },
                         "pos_rel": {
@@ -913,19 +925,19 @@
                             "y": -1.0
                         },
                         "scale": {
-                            "x": 0.22222223877906799,
-                            "y": 0.22222223877906799
+                            "x": 0.3333333432674408,
+                            "y": 0.3333333432674408
                         },
                         "scale_rel": {
                             "x": 0.3333333432674408,
                             "y": 0.3333333432674408
                         },
                         "bounds": {
-                            "x": 1280.0,
-                            "y": 720.0
+                            "x": 1920.0,
+                            "y": 1080.0
                         },
                         "bounds_rel": {
-                            "x": 3.5555555820465088,
+                            "x": 3.555555582046509,
                             "y": 2.0
                         },
                         "scale_filter": "disable",
@@ -968,8 +980,8 @@
                             "y": -1.0
                         },
                         "scale": {
-                            "x": 0.66666668653488159,
-                            "y": 0.66666668653488159
+                            "x": 1.0,
+                            "y": 1.0
                         },
                         "scale_rel": {
                             "x": 1.0,
@@ -1019,10 +1031,32 @@
             "deinterlace_mode": 0,
             "deinterlace_field_order": 0,
             "monitoring_type": 0,
+            "monitoring_enabled": false,
+            "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e",
             "private_settings": {}
         }
     ],
     "groups": [],
+    "scene_order": [
+        {
+            "name": "Rode + Screen + Brio"
+        },
+        {
+            "name": "Rode + Screen"
+        },
+        {
+            "name": "AirPods + Screen + Brio"
+        },
+        {
+            "name": "AirPods + Screen"
+        }
+    ],
+    "current_scene": "AirPods + Screen",
+    "current_program_scene": "AirPods + Screen",
+    "canvases": [],
+    "current_transition": "Fade",
+    "transition_duration": 300,
+    "transitions": [],
     "quick_transitions": [
         {
             "name": "Cut",
@@ -1046,13 +1080,10 @@
             "fade_to_black": true
         }
     ],
-    "transitions": [],
     "saved_projectors": [],
-    "current_transition": "Fade",
-    "transition_duration": 300,
     "preview_locked": false,
     "scaling_enabled": false,
-    "scaling_level": 0,
+    "scaling_level": -11,
     "scaling_off_x": 0.0,
     "scaling_off_y": 0.0,
     "virtual-camera": {
@@ -1083,9 +1114,9 @@
         "x": 1920,
         "y": 1080
     },
-    "version": 2,
     "migration_resolution": {
         "x": 1920,
         "y": 1080
-    }
+    },
+    "version": 2
 }

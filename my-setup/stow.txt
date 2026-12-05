@@ -25,7 +25,7 @@ zsh
 [MACOS]
 
 # alfred-macos # do not stow, change preferences folder from Alfred app
-obs-macos
+# obs-macos # stowed as folder
 iterm2-macos
 mactop-macos
 cursor-macos
